@@ -11,4 +11,4 @@ Dans la vue SVN Repository Exploring, cliquer sur le bouton **New Repository Loc
 
 Déplier l'arborescence du repository **https://github.com/faudet78/LetsGo > trunk**, puis faire un clique droit sur le projet **siteCovoiturage** et enfin cliquer sur **Check Out**
 
-Une fois le projet récupéré, l'importé dans STS (si cela n'a pas été fait lors du check out) en cliquant sur **File > Import...** et sélectionner le projet siteCovoiturage.
+Une fois le projet récupéré, l'importer dans STS (si cela n'a pas été fait lors du check out) en cliquant sur **File > Import...** et sélectionner le projet siteCovoiturage.
